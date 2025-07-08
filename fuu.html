@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <div class="slideshow-container">
+  <img class="slideshow-image" src="../VVOM1579.WEBP" alt="Image 1">
+  <img class="slideshow-image" src="../QDLQ8528.PNG" alt="Image 2" style="display: none;">
+  <img class="slideshow-image" src="../QDLQ8528.PNG" alt="Image 3" style="display: none;">
+  <!-- <img class="slideshow-image" src="../VVOM1579.WEBP" alt="Image 4" style="display: none;">
+  <img class="slideshow-image" src="../VVOM1579.WEBP" alt="Image 5" style="display: none;"> -->
+</div>
+
+<script>
+  const images = document.querySelectorAll('.slideshow-image');
+let currentImage = 0;
+
+setInterval(() => {
+  images[currentImage].style.display = 'none';
+  currentImage = (currentImage + 1) % images.length;
+  images[currentImage].style.display = 'block';
+}, 5000); // 5000ms = 5 seconds
+</script>
+
+</body>
+</html>

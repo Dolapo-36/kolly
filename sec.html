@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Options</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .save-contact {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #2d421b;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-size: 18px;
+      text-decoration: none;
+      margin-bottom: 30px;
+      transition: background 0.3s ease;
+    }
+
+    .save-contact:hover {
+      background-color: #1f2e13;
+    }
+
+    .save-contact i {
+      margin-right: 10px;
+    }
+
+    .contact-options {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .option {
+      text-align: center;
+    }
+
+    .option a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #2d421b;
+      color: white;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      font-size: 30px;
+      margin: 0 auto 10px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .option a:hover {
+      background-color: #1f2e13;
+    }
+
+    .option label {
+      font-size: 16px;
+      color: #000;
+    }
+
+    @media (max-width: 600px) {
+      .contact-options {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Save Contact Button -->
+  <a class="save-contact" href="your-contact.vcf" download>
+    <i class="fa fa-user-plus"></i> Save Contact
+  </a>
+
+  <!-- Contact Options -->
+  <div class="contact-options">
+    <!-- Call -->
+    <div class="option">
+      <a href="tel:‪+2348012345678‬"><i class="fa fa-phone"></i></a>
+      <label>Call</label>
+    </div>
+
+    <!-- Email -->
+    <div class="option">
+      <a href="mailto:example@email.com"><i class="fa fa-envelope"></i></a>
+      <label>Email</label>
+    </div>
+
+    <!-- WhatsApp -->
+    <div class="option">
+      <a href="https://wa.me/2348012345678" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <label>WhatsApp</label>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+*{
+      box-sizing: border-box;
+      margin: 0;
+      border: 0;
+    }
+    .all{
+        background-color: green;
+        height: 300px;
+    }
+    .a{
+        height: 70px;
+        width: 70px;
+        border-radius: 60px;
+        margin-left: 45%;
+        margin-top: 90px;
+    }
+    .b{
+        height: 100px;
+        width: 100px;
+        border-radius: 60px;
+        margin-left: 45%;
+        margin-top: 90px;
+    }
+    .div{
+        /* background-color: blue; */
+        /* height: 100px; */
+        text-align: center;
+    }
+    .h{
+        /* color: red; */
+        font-family: sans-serif;
+        display: flex;
+        /* padding: 10%; */
+        /* padding: 100px; */
+        padding-left: 35%;
+        padding-right: 0%;
+        padding-top: 70px;
+        font-size: large;
+        /* margin-bottom: -100px; */
+    }
+    .gh{
+        /* display: block; */
+        color: black;
+        padding: 00px;
+        /* color: #8A5B44; */
+        font-family: sans-serif;
+    }
+    .h3{
+        color: black;
+        font-size: 15px;
+        font-family: monospace;
+        padding-left: 13%;
+        padding-right: 0%;
+    }
